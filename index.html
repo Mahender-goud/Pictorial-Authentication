@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pictorial Password Authentication</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Pictorial Password Authentication</h1>
+  <p>Upload an image and select a grid pattern as your password</p>
+
+  <div class="upload">
+    <label for="imgInput">Upload Image</label>
+    <input type="file" id="imgInput" accept="image/*">
+  </div>
+
+  <img id="preview">
+
+  <div class="grid" id="grid"></div>
+
+  <div class="buttons">
+    <button class="primary" onclick="setPassword()">Set Password</button>
+    <button class="secondary" onclick="verifyPassword()">Verify Password</button>
+  </div>
+
+  <footer>
+    <p>Developed by Mahender Goud</p>
+    <a href="https://github.com/Mahender-goud" target="_blank">
+      GitHub Profile
+    </a>
+  </footer>
+</div>
+
+<div class="popup" id="popup">
+  <div class="popup-box" id="popupText"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
